@@ -3,7 +3,7 @@ $conn = mysqli_connect(
     "localhost",
     "root",
     "",
-    "permohonan_db"
+    "borang_permohonan"
 );
 
 if (!$conn) {
